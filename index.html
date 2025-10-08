@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meow Donut Dash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Intro Scene -->
+    <div id="intro-scene">
+        <div id="intro-content-box">
+            <div id="intro-image"></div>
+            <p id="intro-text"></p>
+            <div class="prompt">按 [SPACE] 繼續</div>
+        </div>
+    </div>
+
+    <!-- Main Game Canvas -->
+    <div id="game-container"></div>
+
+    <!-- Game UI Overlays -->
+    <div id="ui-container">
+        <div id="countdown-box"></div>
+        <div id="game-hud">
+            <div id="timer">時間: 0.00</div>
+        </div>
+        <div id="end-box">
+            <h1 id="end-title"></h1>
+            <p id="end-subtitle"></p>
+            <div class="prompt">按 [R] 重新開始</div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
